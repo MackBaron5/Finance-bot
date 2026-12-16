@@ -2,7 +2,7 @@ import requests
 
 
 def get_stock_price(symbol: str, api_key: str) -> str:
-    url = "https://alphavantage.co"
+    url = "https://alphavantage.co" + "/query"
     params = {
         "function": "GLOBAL_QUOTE",
         "symbol": symbol.upper(),
